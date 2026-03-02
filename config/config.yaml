@@ -1,0 +1,23 @@
+manuals_dir: "C:\\Users\\PC\\Desktop\\MANUALS"
+bot_data_dir: "C:\\ManpowerAutomation\\BotData"
+avatar_image_path: "C:\\ManpowerAutomation\\BotData\\assets\\robot.jpg"
+
+performance:
+  mode: "cpu"  # cpu | gpu
+  embedding_batch_size: 32
+
+retrieval:
+  top_k: 5
+
+embedding:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+
+llm:
+  provider: "mock"  # openai | ollama | mock
+  openai:
+    model: "gpt-4o-mini"
+    temperature: 0.2
+  ollama:
+    base_url: "http://localhost:11434"
+    model: "llama3.1"
+    temperature: 0.2
